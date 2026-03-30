@@ -1,0 +1,38 @@
+{
+    "extends": "@vue/tsconfig/tsconfig.json",
+    "compilerOptions": {
+        "allowJs": true,
+        "sourceMap": true,
+        "baseUrl": ".",
+        "moduleResolution": "node",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ]
+        },
+        "lib": [
+            "esnext",
+            "dom"
+        ],
+        "types": [
+            "node",
+            "@dcloudio/types",
+            "miniprogram-api-typings",
+            "@uni-helper/uni-app-types",
+            "@uni-helper/uni-ui-types",
+            "vite/client"
+        ]
+    },
+    "vueCompilerOptions": {
+        // experimentalRuntimeMode 已废弃，请升级 Vue - Official 插件至最新版本
+        "plugins": [
+            "@uni-helper/uni-app-types/volar-plugin"
+        ]
+    },
+    "include": [
+        "src/**/*.ts",
+        "src/**/*.d.ts",
+        "src/**/*.tsx",
+        "src/**/*.vue"
+    ]
+}

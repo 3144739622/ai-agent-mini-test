@@ -1,0 +1,182 @@
+.flexLayout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.flexLayoutLeft {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.flexLayoutColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.common-bg-img-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.crm-input-box {
+    :deep(.is-input-border) {
+        border-radius: 30rpx !important;
+    }
+
+    :deep(.uni-icons.uniui-search) {
+        color: #000 !important;
+    }
+}
+:deep(.uni-calendar-item--multiple .uni-calendar-item--before-checked ){
+    background-color: #ffe600 !important;
+}
+:deep(.uni-calendar-item__weeks-box .uni-calendar-item--checked ){
+    background-color: #ffe600 !important;
+}
+:deep(.uni-calendar-item--multiple .uni-calendar-item--after-checked){
+    background-color: #ffe600 !important;
+}
+
+
+:deep(.uni-datetime-picker--btn){
+    background-color: #ffe600 !important;
+}
+
+.crm-select-box {
+    :deep(.uni-select) {
+        // 后来发现提供了方法 隐藏边框 :inputBorder="false"
+        border: none !important;
+        text-align: right !important;
+
+        .uni-select__input-text {
+            padding-right: 36rpx;
+        }
+
+        .uni-select__input-placeholder {
+            font-family: PingFangSC, PingFang SC;
+            font-weight: 400;
+            font-size: 28rpx;
+            color: #B9B9B9;
+            text-align: right;
+        }
+    }
+}
+
+.crm-text-ellipsis {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.crm-common-cellList-right {
+    :deep(.value-box) {
+        text-align: right !important;
+    }
+
+    :deep(.List-item-box) {
+        font-size: 28rpx !important;
+    }
+}
+
+
+.crm-common-required {
+    color: #ff4d4f;
+    margin-left: 4rpx;
+}
+
+// 覆盖uni-ui的样式
+.crm-common-cover {
+    &.CustomerGroupPicker-box {
+        :deep(.selected-area) {
+            flex: unset !important;
+            height: 100rpx !important;
+        }
+
+        :deep(.selected-list) {
+            flex-wrap: wrap !important;
+        }
+    }
+}
+
+
+.common-page-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.crm-common-noMore {
+    font-size: 24rpx;
+    color: #666;
+    text-align: center;
+}
+
+.base-container {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    overflow-y: auto;
+    position: relative;
+    padding: 24rpx;
+    background-color: rgb(243, 243, 243);
+    box-sizing: border-box;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.base_scroll_view {
+    flex: 1;
+    height: 100%;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.base_total_box {
+    text-align: center;
+    font-weight: 400;
+    font-size: 24rpx;
+    color: #929292;
+    padding: 20rpx 0 22rpx 0;
+}
+
+.common_tab_bar {
+    width: 100%;
+
+    .tab-item {
+        position: relative;
+    }
+
+    .tab-text {
+        font-weight: 600;
+        font-size: 30rpx;
+        color: #666666;
+        line-height: 42rpx;
+        text-align: left;
+        font-style: normal;
+    }
+
+    .tab-text-active {
+        font-weight: 600;
+        font-size: 30rpx;
+        color: #000000;
+        line-height: 42rpx;
+        text-align: left;
+        font-style: normal;
+    }
+
+    .active-tips {
+        height: 15rpx;
+        position: absolute;
+        width: 100%;
+        bottom: 0;
+        background-color: rgba(255, 230, 0, 0.5);
+    }
+}

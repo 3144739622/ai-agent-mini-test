@@ -1,0 +1,124 @@
+.common-tag-box {
+    font-size: 24rpx;
+    padding: 4rpx 8rpx;
+    font-weight: 500;
+    font-family: PingFangSC, PingFang SC;
+    flex-shrink: 0;
+
+    &.tag_1,&.tag_2,&.tag_3,&.tag_10{
+        border: 2rpx solid #FFEBC6;
+        flex-shrink: 0;
+    }
+
+    &.tag_1, &.tag_10 {
+        color: #ec9a00;
+        background: #fff8e3;
+        border-radius: 6rpx;
+    }
+
+    &.tag_2 {
+        background: #DEFFE5;
+        border-radius: 4rpx;
+        color: #27A440;
+    }
+
+    &.tag_3 {
+        color: #116CFF;
+        background: #E8F0FF;
+        border-radius: 4rpx;
+        border: 2rpx solid #D8E4FB;
+    }
+}
+
+.common-select-tag-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.common-select-tag {
+    font-family: PingFangSC, PingFang SC;
+    background: #f5f5f5;
+    border-radius: 8rpx;
+    font-weight: 400;
+    font-size: 26rpx;
+    color: #2d2d2d;
+    margin-right: 26rpx;
+    min-width: 176rpx;
+    height: 66rpx;
+    line-height: 66rpx;
+    text-align: center;
+    padding: 0 10rpx;
+
+    &.active {
+        background: #fff3cd;
+        border: 2rpx solid #ffca00;
+        color: #765830;
+    }
+    &.disabled {
+        background: #ffffff;
+        color: #c5c2c2;
+    }
+
+}
+
+
+.common-contract-tag-box {
+    font-weight: 500;
+    font-size: 28rpx;
+    color: #000000;
+    line-height: 40rpx;
+    text-align: right;
+    font-style: normal;
+
+    &.tag_1::before, &.tag_3::before, &.tag_4::before, &.tag_5::before, &.tag_6::before {
+        content: '';
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        background-color: #ffa70b;
+        border-radius: 50%; /* 变成圆形 */
+        margin-right: 6px; /* 和后面内容拉开一点距离 */
+        vertical-align: middle; /* 垂直对齐 */
+    }
+
+    &.tag_2::before {
+        content: '';
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        background-color: #4EB988;
+        border-radius: 50%; /* 变成圆形 */
+        margin-right: 6px; /* 和后面内容拉开一点距离 */
+        vertical-align: middle; /* 垂直对齐 */
+    }
+
+    &.tag_10::before, &.tag_30::before {
+        content: '';
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        background-color: #ffa70b;
+        border-radius: 50%; /* 变成圆形 */
+        margin-right: 6px; /* 和后面内容拉开一点距离 */
+        vertical-align: middle; /* 垂直对齐 */
+    }
+
+    &.sign_1, &.sign_3, &.sign_4, &.sign_5, &.sign_6, &.sign_7 {
+        font-weight: 500;
+        font-size: 24rpx;
+        color: #ffa300;
+        line-height: 34rpx;
+        text-align: left;
+        font-style: normal;
+    }
+    &.sign_2 {
+        font-weight: 500;
+        font-size: 24rpx;
+        color: #4EB988;
+        line-height: 34rpx;
+        text-align: left;
+        font-style: normal;
+    }
+}

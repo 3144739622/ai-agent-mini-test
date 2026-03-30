@@ -1,0 +1,28 @@
+.common-list-item-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24rpx;
+    text-align: left;
+    font-family: PingFangSC, PingFang SC;
+    font-weight: 400;
+    font-size: 26rpx;
+    color: #444;
+
+    &.common-list-item-column-box{
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .label-box {
+      flex-shrink: 0;
+      min-width: 70rpx;
+      margin-right: 26rpx;
+    }
+    .value-box {
+      flex: 1;
+      color: #000;
+      flex-wrap: wrap;
+      word-break: break-word;
+    }
+  }

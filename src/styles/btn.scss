@@ -1,0 +1,51 @@
+.common-add-btn-box {
+    width: 132rpx;
+    height: 132rpx;
+    position: fixed;
+    bottom: 108rpx;
+    right: 28rpx;
+}
+
+.common-submit-mini-btn,.common-cancel-mini-btn {
+    border-radius: 16rpx;
+    font-size: 28rpx;
+    height: 68rpx;
+    line-height: 68rpx;
+    margin: 10rpx 0;
+    &:active {
+        opacity: 0.8;
+    }
+    width: 100%;
+    background: #ffe600;
+}
+
+.common-cancel-mini-btn {
+    background: #efefef;
+}
+
+.common-submit-btn,.common-cancel-btn{
+    border-radius: 16rpx;
+    font-size: 32rpx;
+    height: 88rpx;
+    line-height: 88rpx;
+    margin: 10rpx 0;
+    &:active {
+        opacity: 0.8;
+    }
+}
+
+.common-submit-btn {
+    width: 100%;
+    background: #ffe600;
+}
+
+.common-cancel-btn {
+    width: 190rpx;
+    background: #efefef;
+}
+
+.common-search-btn {
+    padding: 0 20rpx;
+    font-size: 24rpx;
+    color: #000;
+}
