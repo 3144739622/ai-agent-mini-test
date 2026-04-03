@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && npm run tsc 2>&1)",
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && npm run lint 2>&1)",
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && rm -f pnpm-lock.yaml)",
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && npm install vue-tsc@2 --save-dev)",
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && npm install vue-tsc@2 --save-dev --legacy-peer-deps)",
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && rm -rf .husky)",
+      "Bash(cd \"G:/code/test/ai-agent-mini-test\" && npm prune --legacy-peer-deps 2>&1)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
